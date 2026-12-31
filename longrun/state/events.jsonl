@@ -1825,3 +1825,19 @@
 {"tick":320822,"epoch":1,"kind":"shock","text":"Shock in Shock Valley: which node types are viable changed abruptly.","data":{"habitat":2}}
 {"tick":320874,"epoch":1,"kind":"shock","text":"Shock in Harsh Highlands: which node types are viable changed abruptly.","data":{"habitat":3}}
 {"tick":320927,"epoch":1,"kind":"shock","text":"Shock in Shock Valley: which node types are viable changed abruptly.","data":{"habitat":2}}
+{"tick":321220,"epoch":1,"kind":"innovation","text":"A new strategy shape spread to 10% of agents: if resource<\u00b7: STEAL; if energy>\u00b7: REPLICATE; if belief<\u00b7: STEAL; else CONSUME","data":{"shape":"if resource<\u00b7: STEAL; if energy>\u00b7: REPLICATE; if belief<\u00b7: STEAL; else CONSUME"}}
+{"tick":321274,"epoch":1,"kind":"shock","text":"Shock in Shock Valley: which node types are viable changed abruptly.","data":{"habitat":2}}
+{"tick":321823,"epoch":1,"kind":"shock","text":"Shock in Shock Valley: which node types are viable changed abruptly.","data":{"habitat":2}}
+{"tick":322063,"epoch":1,"kind":"generation","text":"Generation 10500 reached.","data":{}}
+{"tick":322105,"epoch":1,"kind":"shock","text":"Shock in Shock Valley: which node types are viable changed abruptly.","data":{"habitat":2}}
+{"tick":322279,"epoch":1,"kind":"shock","text":"Shock in Harsh Highlands: which node types are viable changed abruptly.","data":{"habitat":3}}
+{"tick":322614,"epoch":1,"kind":"shock","text":"Shock in Shock Valley: which node types are viable changed abruptly.","data":{"habitat":2}}
+{"tick":322699,"epoch":1,"kind":"shock","text":"Shock in Shock Valley: which node types are viable changed abruptly.","data":{"habitat":2}}
+{"tick":323040,"epoch":1,"kind":"innovation","text":"A new strategy shape spread to 13% of agents: if resource<\u00b7: STEAL; if energy>\u00b7: REPLICATE; if company>\u00b7: MOVE; if crowding<\u00b7: SHARE; else CONSUME","data":{"shape":"if resource<\u00b7: STEAL; if energy>\u00b7: REPLICATE; if company>\u00b7: MOVE; if crowding<\u00b7: SHARE; else CONSUME"}}
+{"tick":323160,"epoch":1,"kind":"innovation","text":"A new strategy shape spread to 10% of agents: if resource<\u00b7: STEAL; if energy>\u00b7: REPLICATE; if crowding<\u00b7: SHARE; else CONSUME","data":{"shape":"if resource<\u00b7: STEAL; if energy>\u00b7: REPLICATE; if crowding<\u00b7: SHARE; else CONSUME"}}
+{"tick":323293,"epoch":1,"kind":"shock","text":"Shock in Harsh Highlands: which node types are viable changed abruptly.","data":{"habitat":3}}
+{"tick":323618,"epoch":1,"kind":"shock","text":"Shock in Shock Valley: which node types are viable changed abruptly.","data":{"habitat":2}}
+{"tick":323822,"epoch":1,"kind":"shock","text":"Shock in Shock Valley: which node types are viable changed abruptly.","data":{"habitat":2}}
+{"tick":324437,"epoch":1,"kind":"shock","text":"Shock in Shock Valley: which node types are viable changed abruptly.","data":{"habitat":2}}
+{"tick":324575,"epoch":1,"kind":"shock","text":"Shock in Shock Valley: which node types are viable changed abruptly.","data":{"habitat":2}}
+{"tick":324915,"epoch":1,"kind":"generation","text":"Generation 10600 reached.","data":{}}
